@@ -1,0 +1,10 @@
+.next/
+node_modules/
+.env*
+*.log
+coverage/
+out/
+build/
+.DS_Store
+README.md
+.git/

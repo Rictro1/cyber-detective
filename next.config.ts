@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // output: 'standalone' -- hanya perlu jika build Docker lokal
 };
 
 export default nextConfig;
